@@ -5,17 +5,11 @@
 ## Клиентская часть
 
 * Android API
-<<<<<<< HEAD
 * Netty
-
-## Серверная часть
-
-* Netty
-=======
 * Jackson
 
 ## Серверная часть
 
 * Netty
 * Jackson
->>>>>>> 1f90fa080b02f47703bf8138f2fb2b2741bb4159
+
