@@ -5,8 +5,8 @@
 ## Клиентская часть
 
 * Android API
+* Netty
 
 ## Серверная часть
 
-* Spring Web Sockets
-* Redis
+* Netty
