@@ -307,7 +307,7 @@
   {
     "responseData": "{
       \"moveNumber\": 10,
-      \"player": \"Mike\",
+      \"player\": \"Mike\",
       \"lastMove\": true,
       \"gameResult\": {}
     }"
