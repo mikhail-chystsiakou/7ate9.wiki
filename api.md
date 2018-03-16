@@ -257,7 +257,6 @@
   | Поле             | Тип              | Mandatory | Описание                      |
   | ---------------- | ---------------- | :-------: | ----------------------------- |
   | privateLobbyInfo | PrivateLobbyInfo |    Yes    | Внутренняя информацию о лобби |
-  | lobbyId          | String           |    Yes    | Id лобби                      |
 
 ### CreateLobbyRequest
 
@@ -320,6 +319,7 @@
   | ----------- | ------ | --------- | ---------------------- |
   | firstCard   | Card   | Yes       | Карта для первого хода |
   | playerCards | Card[] | Yes       | Карты игрока           |
+  | lobbyId     | String | Yes       | Id лобби               |
 
 - Пример:
 
