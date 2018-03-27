@@ -181,14 +181,14 @@
 
 ## Сообщения для работы с лобби
 
-### LobbySubscribeRequest
+### LobbyListSubscribeRequest
 
 Подписка на обновления списка лобби.
 
 - Направление: клиент → сервер
 
 
-- `_type`: "LobbySubscribeRequest"
+- `_type`: "LobbyListSubscribeRequest"
 
 - Описание полей
 
@@ -205,14 +205,14 @@
   ```
 
 
-### LobbyUnsubscribeRequest
+### LobbyListUnsubscribeRequest
 
 Отписка от обновления списка лобби.
 
 - Направление: клиент → сервер
 
 
-- `_type`: "LobbyUnsubscribeRequest"
+- `_type`: "LobbyListUnsubscribeRequest"
 
 - Описание полей
 
@@ -300,7 +300,7 @@
   | --------- | ----------------- | --------- | ------------------------ |
   | lobbyList | PublicLobbyInfo[] | Yes       | Обновленный список лобби |
 
-### LeaveLobby
+### LeaveLobbyRequest
 
 Выход из лобби.
 
@@ -314,16 +314,16 @@
 
 ## Внутриигровые сообщения
 
-### GameStartedEvent
+### GameStartedNotification
 
 - Направление: сервер → клиент
 
 - Назначение: 
 
-  - уведомление о начале игры 
+  - уведомление о начале игры
   - инициализация первого хода
 
-- `_type`: "GameStartedEvent"
+- `_type`: "GameStartedNotification"
 
 - Описание полей
 
@@ -410,7 +410,7 @@
   }
   ```
 
-### NewStateEvent
+### NewStateNotification
 
 - Направление: сервер → все клиенты игры
 
@@ -419,17 +419,18 @@
   - уведомление всех клиентов о сделанном ходе
   - если ход был последним, уведомление о конце игры
 
-- `_type`: "NewStateEvent"
+- `_type`: "NewStateNotification"
 
 - Описание полей
 
   | Поле       | Тип        | Mandatory                    | Описание                                 |
   | ---------- | ---------- | ---------------------------- | ---------------------------------------- |
   | moveNumber | Number     | Yes                          | Номер хода                               |
-  | moveWinner | String     | Yes                          | Имя игрока, сделавшего правильный ход    |
-  | lastMove   | Boolean    | Yes                          | Был ли это последний ход                 |
-  | nextCard   | Card       | Yes (если `last_move=false`) | Если это не последний ход, указывает карту на следующий ход |
-  | gameResult | GameResult | Yes  (если `last_move=true`) | Информация о результатах игры            |
+  | moveWinner | String     | No (empty in generated move) | Имя игрока, сделавшего правильный ход    |
+  | lastMove   | Boolean    | No (default false)           | Был ли это последний ход                 |
+  | stalemate  | Boolean    | No (default true)            | Если                                     |
+  | nextCard   | Card       | No (если `last_move=false`)  | Если это не последний ход, указывает карту на следующий ход |
+  | gameResult | GameResult | No  (если `last_move=true`)  | Информация о результатах игры            |
 
 - Пример:
 
