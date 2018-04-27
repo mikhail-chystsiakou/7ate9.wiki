@@ -441,14 +441,14 @@
 
 - Описание полей
 
-  | Поле       | Тип        | Mandatory                    | Описание                                 |
-  | ---------- | ---------- | ---------------------------- | ---------------------------------------- |
-  | moveNumber | Number     | Yes                          | Номер хода                               |
-  | moveWinner | String     | No (empty in generated move) | Имя игрока, сделавшего правильный ход    |
-  | lastMove   | Boolean    | No (default false)           | Был ли это последний ход                 |
+  | Поле       | Тип        | Mandatory                    | Описание                                                     |
+  | ---------- | ---------- | ---------------------------- | ------------------------------------------------------------ |
+  | moveNumber | Number     | Yes                          | Номер хода                                                   |
+  | moveWinner | String     | No (empty in generated move) | ID игрока, сделавшего правильный ход                         |
+  | lastMove   | Boolean    | No (default false)           | Был ли это последний ход                                     |
   | stalemate  | Boolean    | No (default true)            | Если никто из игроков не может сделать ход и следующий ход будет сгенерирован |
-  | nextCard   | Card       | No (если `last_move=false`)  | Если это не последний ход, указывает карту на следующий ход |
-  | gameResult | GameResult | No  (если `last_move=true`)  | Информация о результатах игры            |
+  | nextCard   | Card       | No (если `last_move=false`)  | Если это не последний ход, указывает карту на следующий ход  |
+  | gameResult | GameResult | No  (если `last_move=true`)  | Информация о результатах игры                                |
 
 - Пример:
 
