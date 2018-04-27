@@ -6,7 +6,7 @@
 
 * Android API
 * Netty
-* Jackson
+* Gson
 
 ## Серверная часть
 
