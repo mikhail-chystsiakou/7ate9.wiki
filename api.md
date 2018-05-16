@@ -47,11 +47,13 @@
     "scores": [
     	{
     		"playerId": "Oleg|42325",
-    		"cardsLeft": 0
+    		"cardsLeft": 0,
+    		"newRating": 1624
   	}, 
       {
   		"playerId": "Kolya|12345",
-        	"cardLeft": 3
+        	"cardLeft": 3,
+    		"newRating": 1546
       }
     ]
   }
@@ -67,13 +69,15 @@
   | --------- | ------ | --------- | ---------------------------------- |
   | playerId  | String | Yes       | Имя игрока                         |
   | cardsLeft | Number | Yes       | Количество оставшихся на руке карт |
+  | newRating | Number | Yes       | Новый рейтинг игрока               |
 
 * Пример:
 
   ```json
   {
     "playerId": "Mike|12345",
-    "cardsLeft": 14
+    "cardsLeft": 14,
+    "newRating": 1723
   }
   ```
 
